@@ -1,0 +1,8 @@
+opencv-python>=4.10
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.8
+dtaidistance>=2.4.0
+hdbscan>=0.8.41
